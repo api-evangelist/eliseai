@@ -80,21 +80,21 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Eliseai Authentication](https://apis.io/security/eliseai/eliseai-authentication/)
-- [Eliseai Domain Security](https://apis.io/security/eliseai/eliseai-domain-security/)
-- [Eliseai Trust Center](https://apis.io/security/eliseai/eliseai-trust-center/)
+- [EliseAI Authentication](https://apis.io/security/eliseai/eliseai-authentication/)
+- [EliseAI Domain Security](https://apis.io/security/eliseai/eliseai-domain-security/)
+- [EliseAI Trust Center](https://apis.io/security/eliseai/eliseai-trust-center/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Eliseai Scopes](https://apis.io/scopes/eliseai/eliseai-scopes/)
+- [EliseAI Scopes](https://apis.io/scopes/eliseai/eliseai-scopes/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.eliseai.com/)
+- [Website](https://eliseai.com/)
 - [Sign up](https://eliseai.com/oneai/book-a-demo)
 - [Support](https://support.meetelise.com/hc/en-us)
 - [Blog](https://eliseai.com/blog)
@@ -104,7 +104,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 18.9** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 18.4** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -113,9 +113,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 19.0 |
-| Access clarity | 39.5 |
+| Access clarity | 40.4 |
 
-**Agent readiness 15.1** — agent-aware
+**Agent readiness 14.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -138,8 +138,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 27.9** — Health
+**Regulatory alignment 23.5** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/eliseai/](https://apis.io/providers/eliseai/).
 
