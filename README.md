@@ -72,9 +72,56 @@ EliseAI is an agentic AI platform that automates communications and operations f
 
 Everything profiled for EliseAI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/eliseai/](https://apis.io/providers/eliseai/)** — or go straight to one of the APIs or properties below.
 
+### APIs (9)
+
+- [EliseAI Calendar API](https://apis.io/apis/eliseai/eliseai-calendar-api/) — The Calendar API from EliseAI, for calendar.
+- [EliseAI Identity Verification API](https://apis.io/apis/eliseai/eliseai-identity-verification-api/) — The Identity Verification API from EliseAI, for identity verification.
+- [EliseAI Maintenance API](https://apis.io/apis/eliseai/eliseai-maintenance-api/) — The Maintenance API from EliseAI, for maintenance.
+- [EliseAI Properties v2 API](https://apis.io/apis/eliseai/eliseai-properties-v2-api/) — The Properties v2 API from EliseAI, for properties v2.
+- [EliseAI Property API](https://apis.io/apis/eliseai/eliseai-property-api/) — The Property API from EliseAI, for property.
+- [EliseAI Prospect API](https://apis.io/apis/eliseai/eliseai-prospect-api/) — The Prospect API from EliseAI, for prospect.
+- [EliseAI Support API](https://apis.io/apis/eliseai/eliseai-support-api/) — The support API from EliseAI, for support.
+- [EliseAI Units v2 API](https://apis.io/apis/eliseai/eliseai-units-v2-api/) — The Units v2 API from EliseAI, for units v2.
+- [EliseAI Workflows API](https://apis.io/apis/eliseai/eliseai-workflows-api/) — The Workflows API from EliseAI, for workflows.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Eliseai Webhooks](https://apis.io/asyncapis/eliseai/eliseai-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [EliseAI Agentic Access](https://apis.io/agentic-access/eliseai/eliseai-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CreateProspectRequest](https://apis.io/schemas/eliseai/eliseai-create-prospect-request/)
+- [CreateWorkOrderRequest](https://apis.io/schemas/eliseai/eliseai-create-work-order-request/)
+- [MaintenanceWorkOrder](https://apis.io/schemas/eliseai/eliseai-maintenance-work-order/)
+- [Property](https://apis.io/schemas/eliseai/eliseai-property/)
+- [Resident](https://apis.io/schemas/eliseai/eliseai-resident/)
+- [UnitV2](https://apis.io/schemas/eliseai/eliseai-unit-v2/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Eliseai Context](https://apis.io/jsonld/eliseai/eliseai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [EliseAI API Rules](https://apis.io/rules/eliseai/eliseai-rules/)
 
 #### Security (3)
 
