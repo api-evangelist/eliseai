@@ -74,8 +74,6 @@ Everything profiled for EliseAI is published on APIs.io rather than in this repo
 
 ### APIs (9)
 
-- [EliseAI Calendar API](https://apis.io/apis/eliseai/eliseai-calendar-api/) — The Calendar API from EliseAI, for calendar.
-- [EliseAI Identity Verification API](https://apis.io/apis/eliseai/eliseai-identity-verification-api/) — The Identity Verification API from EliseAI, for identity verification.
 - [EliseAI Maintenance API](https://apis.io/apis/eliseai/eliseai-maintenance-api/) — The Maintenance API from EliseAI, for maintenance.
 - [EliseAI Properties v2 API](https://apis.io/apis/eliseai/eliseai-properties-v2-api/) — The Properties v2 API from EliseAI, for properties v2.
 - [EliseAI Property API](https://apis.io/apis/eliseai/eliseai-property-api/) — The Property API from EliseAI, for property.
@@ -83,6 +81,8 @@ Everything profiled for EliseAI is published on APIs.io rather than in this repo
 - [EliseAI Support API](https://apis.io/apis/eliseai/eliseai-support-api/) — The support API from EliseAI, for support.
 - [EliseAI Units v2 API](https://apis.io/apis/eliseai/eliseai-units-v2-api/) — The Units v2 API from EliseAI, for units v2.
 - [EliseAI Workflows API](https://apis.io/apis/eliseai/eliseai-workflows-api/) — The Workflows API from EliseAI, for workflows.
+- [EliseAI Calendar API](https://apis.io/apis/eliseai/eliseai-calendar-api/) — The Calendar API from EliseAI, for calendar.
+- [EliseAI Identity Verification API](https://apis.io/apis/eliseai/eliseai-identity-verification-api/) — The Identity Verification API from EliseAI, for identity verification.
 
 ### Published properties
 
